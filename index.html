@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #eef2f6;
+      color: #1f2933;
+    }
+
+    .form-card {
+      width: 100%;
+      max-width: 440px;
+      background: #ffffff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .form-card h1 {
+      margin: 0 0 0.25rem;
+      font-size: 1.5rem;
+    }
+
+    .form-card p {
+      margin: 0 0 1.5rem;
+      color: #52606d;
+      font-size: 0.95rem;
+    }
+
+    .field {
+      margin-bottom: 1.1rem;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.35rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 0.65rem 0.75rem;
+      font: inherit;
+      color: inherit;
+      background: #fff;
+      border: 1px solid #cbd2d9;
+      border-radius: 6px;
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 2px solid #2f6fed;
+      outline-offset: 1px;
+      border-color: #2f6fed;
+    }
+
+    .checkbox {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    .checkbox input {
+      width: auto;
+    }
+
+    .checkbox label {
+      margin: 0;
+      font-weight: 400;
+    }
+
+    button {
+      width: 100%;
+      padding: 0.75rem;
+      font: inherit;
+      font-weight: 600;
+      color: #fff;
+      background: #2f6fed;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #2459c4;
+    }
+  </style>
+</head>
+<body>
+
+  <form class="form-card" action="#" method="post">
+    <h1>Contact us</h1>
+    <p>Fill in the form and we'll get back to you.</p>
+
+    <div class="field">
+      <label for="name">Full name</label>
+      <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+    </div>
+
+    <div class="field">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+    </div>
+
+    <div class="field">
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic">
+        <option value="general">General question</option>
+        <option value="support">Support</option>
+        <option value="feedback">Feedback</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+    </div>
+
+    <div class="checkbox">
+      <input type="checkbox" id="agree" name="agree" required>
+      <label for="agree">I agree to be contacted about my request</label>
+    </div>
+
+    <button type="submit">Send message</button>
+  </form>
+
+</body>
+</html>
